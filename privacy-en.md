@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Last updated:** November 15, 2026
+**Last updated:** December 10, 2026
 
 This policy explains how the Fonksiyonel Fitness Timer mobile app (the "App") collects, uses, shares and protects your personal data. It follows Turkey's Personal Data Protection Law No. 6698 (KVKK), the EU and UK General Data Protection Regulation (GDPR) and US state privacy laws.
 
@@ -24,6 +24,7 @@ This policy explains how the Fonksiyonel Fitness Timer mobile app (the "App") co
 
 - **Health Connect:** If you allow it, we **write** a completed workout to Health Connect as an exercise session and estimated active calories. We do **not read** any data from Health Connect. This data is not sent to our servers and is never used for advertising.
 - **Bluetooth heart rate strap:** Heart rate read from a strap you connect is only shown on your device's screen; it is not stored or sent to our servers.
+- **Calorie calculator:** The sex, age, weight, height, activity level, (optional) body fat and the neck, waist and hip measurements you enter for the body fat estimate in Settings > Calorie Calculator are stored only on your device; they are not sent to our servers or shared with anyone. They are removed from the device when you sign out or delete your account. Results are estimates, not medical advice.
 - Workouts you complete and scores you save while signed in are stored linked to your account and synced across your devices. Workouts done without signing in stay on your device; when you sign in, you are asked whether to add them to your account.
 
 ### Device permissions
