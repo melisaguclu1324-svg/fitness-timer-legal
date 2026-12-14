@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-**Son güncelleme:** 15 Kasım 2026
+**Son güncelleme:** 10 Aralık 2026
 
 Bu politika, Fonksiyonel Fitness Timer mobil uygulamasının ("Uygulama") kişisel verilerinizi nasıl topladığını, kullandığını, paylaştığını ve koruduğunu açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK), AB ve Birleşik Krallık Genel Veri Koruma Tüzüğü (GDPR) ve ABD eyalet gizlilik yasaları esas alınarak hazırlanmıştır.
 
@@ -24,6 +24,7 @@ Bu politika, Fonksiyonel Fitness Timer mobil uygulamasının ("Uygulama") kişis
 
 - **Health Connect:** İzin verirseniz tamamlanan antrenmanı egzersiz kaydı ve tahmini yakılan kalori olarak Health Connect'e **yazarız**. Health Connect'ten hiçbir veri **okumayız**. Bu veriler sunucularımıza gönderilmez ve reklam amacıyla kullanılmaz.
 - **Bluetooth nabız bandı:** Bağladığınız nabız bandından okunan nabız yalnızca cihazınızın ekranında gösterilir; saklanmaz ve sunucularımıza gönderilmez.
+- **Kalori hesabı:** Ayarlar > Kalori Hesabı'na girdiğiniz cinsiyet, yaş, kilo, boy, aktivite düzeyi, (isteğe bağlı) yağ oranı ve vücut yağı hesabı için girdiğiniz boyun, bel ve kalça ölçüleri yalnızca cihazınızda saklanır; sunucularımıza gönderilmez ve kimseyle paylaşılmaz. Hesaptan çıkış yaptığınızda veya hesabınızı sildiğinizde cihazdan silinir. Sonuçlar tahminidir, tıbbi tavsiye değildir.
 - Giriş yapmışken tamamladığınız antrenmanlar ve kaydettiğiniz skorlar hesabınızla ilişkilendirilerek saklanır ve cihazlarınız arasında eşitlenir. Giriş yapmadan yaptığınız antrenmanlar yalnızca cihazınızda kalır; giriş yaptığınızda bunları hesabınıza aktarmak isteyip istemediğiniz sorulur.
 
 ### Cihaz izinleri
