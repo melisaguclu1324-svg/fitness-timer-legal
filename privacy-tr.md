@@ -1,103 +1,100 @@
+---
+title: Gizlilik Politikası
+---
+
 # Gizlilik Politikası
 
-**Son güncelleme:** 10 Aralık 2026
+**Son güncelleme:** 27 Aralık 2026
 
-Bu politika, Fonksiyonel Fitness Timer mobil uygulamasının ("Uygulama") kişisel verilerinizi nasıl topladığını, kullandığını, paylaştığını ve koruduğunu açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK), AB ve Birleşik Krallık Genel Veri Koruma Tüzüğü (GDPR) ve ABD eyalet gizlilik yasaları esas alınarak hazırlanmıştır.
+Bu politika, Fonksiyonel Fitness Timer mobil uygulamasının ("Uygulama") kişisel verilerinizi nasıl işlediğini, kimlerle paylaştığını ve koruduğunu açıklar. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK), AB ve Birleşik Krallık Genel Veri Koruma Tüzüğü (GDPR) ve ABD eyalet gizlilik yasaları esas alınarak hazırlanmıştır.
 
 **Veri sorumlusu:** Melisa Güçlü (Fonksiyonel Fitness Timer yayıncısı)
 **İletişim:** melisaguclu@protonmail.com
 
-## 1. Topladığımız veriler
+Uygulama **hesap açmadan** kullanılır. Ad, e-posta adresi ya da profil bilgisi istemeyiz.
+
+## 1. İşlenen veriler
 
 | Kategori | Veriler | Ne zaman |
 |---|---|---|
-| Hesap | E-posta adresi, ad, kullanıcı adı. Google ile girişte Google hesabınızın adı ve e-postası. Zamanlayıcıları hesap açmadan kullanırken hesap verisi toplanmaz. | Kayıt / giriş |
-| Profil | Profil fotoğrafı, biyografi, favori hareket | Siz eklediğinizde |
-| Antrenman | Tamamlanan zamanlayıcı antrenmanları (mod, süre, tur, çalışma/dinlenme süresi, tarih); kaydettiğiniz skorlar (antrenman adı, süre, tur/tekrar, kaldırılan ağırlık), kişisel rekorlar, XP, seri, lig ve rozetler | Giriş yapmışken antrenman tamamladığınızda veya skor kaydettiğinizde |
-| Topluluk | Paylaştığınız antrenmanlar, yorumlar, beğeniler, şikayet ettiğiniz içerikler ve engellediğiniz kullanıcılar | Topluluk özelliklerini kullandığınızda |
-| Bildirim | Firebase Cloud Messaging cihaz belirteci, pazarlama bildirimi tercihiniz | Bildirimlere izin verdiğinizde |
-| Satın alma | Premium durumu ve satın alma kayıtları (abonelik ya da tek seferlik satın alma; RevenueCat üzerinden). Kart ve ödeme bilgileriniz yalnızca Google Play tarafından işlenir, bize ulaşmaz. | Premium satın aldığınızda |
-| Reklam | Reklam kimliği (Advertising ID), IP adresi, cihaz bilgisi | Ücretsiz sürümde reklam gösterilirken |
-| Teknik | Çökme raporları (cihaz modeli, işletim sistemi, uygulama sürümü, hata kaydı), bot koruması sinyalleri | Uygulama çöktüğünde / giriş ve kayıt sırasında |
+| Reklam | Reklam kimliği (Advertising ID), IP adresi, cihaz bilgisi, reklam gösterimi ve etkileşimi | Reklam gösterilirken (Google AdMob) |
+| Teknik | IP adresi ve bağlantı kaydı | Antrenman (WOD) listesi sunucudan indirilirken |
+| Çökme raporu | Cihaz modeli, işletim sistemi, uygulama sürümü, hata kaydı | Yalnızca siz açarsanız, uygulama hata verdiğinde |
 
-### Sağlık ve fitness verileri
+### Yalnızca cihazınızda kalan veriler
 
+Aşağıdakiler cihazınızda saklanır; sunucularımıza gönderilmez ve biz bunlara erişemeyiz:
+
+- Tamamladığınız antrenmanlar, kaydettiğiniz skorlar ve kişisel rekorlar.
+- **Kalori hesabı:** Ayarlar > Kalori Hesabı'na girdiğiniz cinsiyet, yaş, kilo, boy, aktivite düzeyi, (isteğe bağlı) yağ oranı ve vücut yağı hesabı için girdiğiniz boyun, bel ve kalça ölçüleri. Sonuçlar tahminidir, tıbbi tavsiye değildir.
+- **Bluetooth nabız bandı:** Bağladığınız banttan okunan nabız yalnızca ekranda gösterilir; saklanmaz.
 - **Health Connect:** İzin verirseniz tamamlanan antrenmanı egzersiz kaydı ve tahmini yakılan kalori olarak Health Connect'e **yazarız**. Health Connect'ten hiçbir veri **okumayız**. Bu veriler sunucularımıza gönderilmez ve reklam amacıyla kullanılmaz.
-- **Bluetooth nabız bandı:** Bağladığınız nabız bandından okunan nabız yalnızca cihazınızın ekranında gösterilir; saklanmaz ve sunucularımıza gönderilmez.
-- **Kalori hesabı:** Ayarlar > Kalori Hesabı'na girdiğiniz cinsiyet, yaş, kilo, boy, aktivite düzeyi, (isteğe bağlı) yağ oranı ve vücut yağı hesabı için girdiğiniz boyun, bel ve kalça ölçüleri yalnızca cihazınızda saklanır; sunucularımıza gönderilmez ve kimseyle paylaşılmaz. Hesaptan çıkış yaptığınızda veya hesabınızı sildiğinizde cihazdan silinir. Sonuçlar tahminidir, tıbbi tavsiye değildir.
-- Giriş yapmışken tamamladığınız antrenmanlar ve kaydettiğiniz skorlar hesabınızla ilişkilendirilerek saklanır ve cihazlarınız arasında eşitlenir. Giriş yapmadan yaptığınız antrenmanlar yalnızca cihazınızda kalır; giriş yaptığınızda bunları hesabınıza aktarmak isteyip istemediğiniz sorulur.
 
 ### Cihaz izinleri
 
 | İzin | Neden |
 |---|---|
-| Bildirimler | Antrenman sayacı, sosyal ve lig bildirimleri |
+| Bildirimler | Çalışan antrenman sayacının bildirimi |
 | Ön plan hizmeti, ekranı açık tutma, titreşim | Sayacın arka planda ve ekran kapalıyken doğru çalışması |
 | Bluetooth (Android 11 ve altında konum) | Nabız bandını bulmak ve bağlamak. Konumunuz toplanmaz; Android 11 ve altında Bluetooth taraması için sistem bu izni ister. |
-| Yerel ağ (Wi-Fi) | Chromecast ile sayacı TV'ye yansıtmak |
 | Health Connect (yalnızca yazma) | Antrenmanınızı Health Connect'e kaydetmek |
 
-## 2. Verileri hangi amaçlarla kullanırız
+## 2. Amaçlar ve hukuki sebepler
 
-- Hesabınızı oluşturmak, kimliğinizi doğrulamak ve hesabınızı korumak
-- Zamanlayıcı, antrenman geçmişi, kişisel rekor, XP, rozet ve lig özelliklerini sunmak
-- Topluluk akışını, yorumları, şikayet ve engelleme sistemini yürütmek; Kullanım Koşulları'nı ihlal eden içerik ve hesapları kaldırmak
-- Bildirim göndermek (pazarlama bildirimleri yalnızca izninizle)
-- Hataları tespit edip uygulamayı iyileştirmek
-- Ücretsiz sürümde reklam göstermek ve premium satın almalarını yönetmek
-- Yasal yükümlülükleri yerine getirmek
+| Amaç | Hukuki sebep (KVKK m.5, GDPR m.6) |
+|---|---|
+| Antrenman listesini sunmak, uygulamayı ve sunucuyu kötüye kullanıma karşı korumak | Meşru menfaat |
+| Uygulamayı ücretsiz sunabilmek için reklam göstermek (kişiselleştirilmemiş) | Meşru menfaat; AB, AEA ve Birleşik Krallık'ta onay |
+| Kişiselleştirilmiş reklam | Açık rıza |
+| Hataları tespit edip düzeltmek (çökme raporu) | Açık rıza |
 
-**Hukuki sebepler (KVKK m.5, GDPR m.6):** sözleşmenin ifası (hesap ve uygulama özellikleri), meşru menfaat (güvenlik, hata tespiti, moderasyon), açık rıza (pazarlama bildirimleri; AB/AEA/BK'de kişiselleştirilmiş reklam; Türkiye'deki kullanıcılar için KVKK m.9 kapsamında yurtdışına aktarım) ve hukuki yükümlülük. Hesap açmak, pazarlama bildirimlerine veya kişiselleştirilmiş reklama rıza verme şartına bağlı değildir. Kaydettiğiniz antrenman verileri sağlığınız veya kondisyonunuz hakkında bilgi verebilir; bu verileri yalnızca kullandığınız özellikleri sunmak için işleriz, reklam için kullanmayız.
+Kişiselleştirilmiş reklam ve çökme raporu **kapalı** gelir. Uygulamayı kullanmak için bunlara izin vermeniz gerekmez. Tercihinizi Ayarlar ekranından istediğiniz zaman değiştirebilirsiniz.
 
 ## 3. Verileri kimlerle paylaşırız
 
-Verilerinizi para karşılığı **satmayız**. Hizmeti sunabilmek için yalnızca aşağıdaki hizmet sağlayıcılarla paylaşırız. Reklam gösterebilmek için Google AdMob reklam kimliğinizi, IP adresinizi ve cihaz bilginizi alır; bazı ABD eyalet yasaları bunu "paylaşım" veya "hedefli reklam" sayar, nasıl kapatacağınız 4. bölümde anlatılır. Antrenman verileriniz AdMob'a gönderilmez.
+Verilerinizi para karşılığı **satmayız**. Reklam gösterebilmek için Google AdMob reklam kimliğinizi, IP adresinizi ve cihaz bilginizi alır; bazı ABD eyalet yasaları bunu "paylaşım" veya "hedefli reklam" sayar. Antrenman verileriniz ve vücut ölçüleriniz AdMob'a gönderilmez.
 
 | Sağlayıcı | Amaç | Konum |
 |---|---|---|
-| Supabase Inc. | Veritabanı, kimlik doğrulama, profil fotoğrafı depolama | Sunucular Frankfurt, Almanya |
-| Google LLC — Firebase Cloud Messaging | Bildirim gönderimi | ABD / küresel |
-| Google LLC — Firebase Crashlytics | Çökme raporları | ABD / küresel |
 | Google LLC — AdMob | Reklam gösterimi ve ölçümü | ABD / küresel |
-| Google LLC — Google ile giriş | Kimlik doğrulama | ABD / küresel |
-| RevenueCat Inc. | Abonelik ve satın alma durumu yönetimi | ABD |
-| Cloudflare Inc. — Turnstile | Bot ve kötüye kullanım koruması | ABD / küresel |
-
-Kullanıcı adınız, profil fotoğrafınız, lig sıralamanız ve paylaştığınız antrenmanlar uygulamadaki diğer kullanıcılara görünür. Antrenman geçmişiniz yalnızca size görünür; liderlik tablolarında yalnızca en iyi skorunuz gösterilir.
+| Google LLC — Firebase Crashlytics | Çökme raporları (yalnızca siz açarsanız) | ABD / küresel |
+| Supabase Inc. | Antrenman listesinin sunulması | Sunucular Frankfurt, Almanya |
 
 Yasal zorunluluk hâlinde yetkili makamlarla bilgi paylaşılabilir.
 
 ### Yurtdışına aktarım
 
-Veritabanımız AB'de (Frankfurt) barındırılır. Hizmet sağlayıcıların bir kısmı ABD'de bulunduğundan ya da küresel çalıştığından verileriniz bulunduğunuz ülkenin dışına aktarılabilir. AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için bu aktarımlar, sağlayıcılarımızın veri işleme sözleşmelerindeki standart sözleşme maddelerine ya da sağlayıcının AB–ABD Veri Gizliliği Çerçevesi sertifikasına dayanır. Türkiye'deki kullanıcılar için aktarım, kayıt sırasında verilen açık rızaya dayanır (KVKK m.9).
+Sağlayıcıların bir kısmı ABD'de bulunduğundan ya da küresel çalıştığından verileriniz bulunduğunuz ülkenin dışında işlenebilir. AEA, Birleşik Krallık ve İsviçre'deki kullanıcılar için bu aktarımlar, sağlayıcıların veri işleme sözleşmelerindeki standart sözleşme maddelerine ya da sağlayıcının AB–ABD Veri Gizliliği Çerçevesi sertifikasına dayanır.
 
-## 4. Reklamlar ve onay
+## 4. Reklamlar
 
-Ücretsiz sürümde Google AdMob reklamları gösterilir: ana ekran, Geçmiş ve WOD sayfalarının altında banner reklam. Çalışan zamanlayıcıda reklam gösterilmez. Ayrıca kendi isteğinizle ödüllü bir reklam izleyerek bir premium özelliği 24 saatliğine açabilirsiniz; bu açma bilgisi yalnızca cihazınızda tutulur. Premium kullanıcılar reklam görmez. AB, AEA ve Birleşik Krallık'taki kullanıcılardan reklam gösterilmeden önce Google'ın onay formu ile izin istenir. Bu tercihi Ayarlar > Reklam Gizlilik Seçenekleri'nden değiştirebilirsiniz. Reklam kimliğinizi cihazınızın ayarlarından sıfırlayabilir veya kişiselleştirilmiş reklamları kapatabilirsiniz. Gizlilik yasası bulunan bir ABD eyaletinde yaşıyorsanız hedefli reklamı aynı yoldan kapatabilirsiniz: Ayarlar > Reklam Gizlilik Seçenekleri (göründüğü yerlerde) ya da cihazınızın reklam kişiselleştirme ayarı.
+Ana ekran, Geçmiş ve WOD sayfalarının altında banner reklam gösterilir. Antrenman sırasında reklam gösterilmez. Kendi isteğinizle ödüllü bir reklam izleyerek bazı özellikleri 24 saatliğine açabilirsiniz; bu açma bilgisi yalnızca cihazınızda tutulur.
 
-## 5. Saklama süresi ve hesap silme
+Kişiselleştirilmiş reklam siz açmadıkça kapalıdır; kapalıyken reklamlar ilgi alanlarınıza göre seçilmez, ancak reklamı göstermek, saymak ve dolandırıcılığı önlemek için bazı veriler yine işlenir. AB, AEA ve Birleşik Krallık'taki kullanıcılardan reklam gösterilmeden önce Google'ın onay formu ile izin istenir. Reklam kimliğinizi cihazınızın ayarlarından sıfırlayabilir ya da silebilirsiniz.
 
-- Verileriniz hesabınız açık olduğu sürece saklanır.
-- **Hesap silme:** Uygulamada Profil > Ayarlar > "Hesabımı ve Tüm Verilerimi Sil" adımıyla hesabınızı hemen silebilirsiniz. Uygulamaya erişiminiz yoksa [Hesap Silme sayfasındaki](account-deletion.html) adımları izleyin.
-- Hesap silindiğinde profiliniz, antrenman geçmişiniz, topluluk içerikleriniz, bildirim belirteciniz ve tercihleriniz kalıcı olarak silinir.
-- Abonelik ve satın alma kayıtları Google Play ve RevenueCat tarafından, kendi yasal saklama yükümlülükleri çerçevesinde tutulabilir. Aboneliğiniz varsa Google Play'den ayrıca iptal etmeniz gerekir.
-- Çökme raporları Firebase tarafından en fazla 90 gün saklanır.
+## 5. Saklama süresi ve silme
+
+- Cihazınızdaki veriler, siz silene ya da uygulamayı kaldırana kadar saklanır. Uygulamayı kaldırmak veya Android ayarlarından uygulama verilerini temizlemek bu verilerin tamamını siler; geri getirilemez.
+- Health Connect'e yazılan antrenmanlar Health Connect'te kalır; oradan silebilirsiniz.
+- Çökme raporları Firebase tarafından en fazla 90 gün saklanır. Çökme raporu tercihini kapattığınızda cihazda gönderilmeyi bekleyen raporlar silinir.
+- Reklam verileri Google'ın kendi saklama kurallarına tabidir.
+- Daha önceki deneme sürümlerinde hesap açtıysanız hesabınızın silinmesini [Hesap Silme sayfasındaki](account-deletion.html) adımlarla isteyebilirsiniz.
 
 ## 6. Güvenlik
 
-Veriler aktarım sırasında TLS ile şifrelenir; sunucuda şifreli olarak depolanır. Veritabanına erişim satır düzeyinde güvenlik kurallarıyla (RLS) sınırlandırılmıştır: kullanıcılar yalnızca kendi özel verilerine erişebilir. Şifreniz bizim tarafımızdan görülemez ve cihazınızda saklanmaz. Hiçbir sistemin %100 güvenli olmadığını hatırlatırız.
+Sunucularla iletişim TLS ile şifrelenir. Cihazınızdaki veriler Android'in uygulama koruması altındadır ve bulut yedeğine alınmaz. Hiçbir sistemin %100 güvenli olmadığını hatırlatırız.
 
 ## 7. Çocuklar
 
-Uygulama 13 yaşın altındaki çocuklara yönelik değildir ve bilerek bu yaş grubundan veri toplamayız. Hesap oluşturmak için 18 yaşından büyük olmak gerekir; kayıt sırasında bunu beyan edersiniz. Böyle bir durumu fark ederseniz bizimle iletişime geçin; ilgili hesabı sileriz.
+Uygulama 18 yaşından küçüklere yönelik değildir ve bilerek bu yaş grubundan veri toplamayız.
 
 ## 8. Haklarınız
 
-KVKK m.11 ve GDPR kapsamında; verilerinizin işlenip işlenmediğini öğrenme, bilgi ve kopya talep etme, düzeltme, silme, işlemeyi kısıtlama veya işlemeye itiraz etme, verilerinizi taşınabilir biçimde alma, aktarıldığı üçüncü kişileri öğrenme, rızanızı geri alma ve zararın giderilmesini talep etme haklarına sahipsiniz. Taleplerinizi melisaguclu@protonmail.com adresine iletebilirsiniz; en geç 30 gün içinde yanıtlarız. Ayrıca Kişisel Verileri Koruma Kurumu'na veya bulunduğunuz ülkenin veri koruma otoritesine şikayette bulunabilirsiniz.
+KVKK m.11 ve GDPR kapsamında; verilerinizin işlenip işlenmediğini öğrenme, bilgi ve kopya talep etme, düzeltme, silme, işlemeyi kısıtlama veya işlemeye itiraz etme, verilerinizi taşınabilir biçimde alma, aktarıldığı üçüncü kişileri öğrenme, rızanızı geri alma ve zararın giderilmesini talep etme haklarına sahipsiniz. Taleplerinizi melisaguclu@protonmail.com adresine iletebilirsiniz; en geç 30 gün içinde yanıtlarız. Cihazınızda kalan verilere biz erişemeyiz. Ayrıca Kişisel Verileri Koruma Kurumu'na veya bulunduğunuz ülkenin veri koruma otoritesine şikayette bulunabilirsiniz.
 
 ### ABD'de yaşayanlar
 
-Gizlilik yasası bulunan bir ABD eyaletinde (ör. Kaliforniya, Colorado, Connecticut, Teksas, Virginia) yaşıyorsanız verilerinizin işlenip işlenmediğini öğrenme, verilerinize erişme, düzeltme, silme, taşınabilir kopya alma ve hedefli reklamdan çıkma talebinde bulunabilirsiniz. Hesabınızdaki adresten melisaguclu@protonmail.com adresine yazın. Talebiniz reddedilirse kararımızı yanıtlayarak itiraz edebilirsiniz; itirazları 45 gün içinde yanıtlarız. Bu hakları kullandığınız için size farklı davranmayız.
+Gizlilik yasası bulunan bir ABD eyaletinde (ör. Kaliforniya, Colorado, Connecticut, Teksas, Virginia) yaşıyorsanız verilerinizin işlenip işlenmediğini öğrenme, verilerinize erişme, düzeltme, silme, taşınabilir kopya alma ve hedefli reklamdan çıkma talebinde bulunabilirsiniz. Hedefli reklam zaten kapalı gelir; açtıysanız Ayarlar ekranından kapatabilirsiniz. Diğer talepler için melisaguclu@protonmail.com adresine yazın. Talebiniz reddedilirse kararımızı yanıtlayarak itiraz edebilirsiniz; itirazları 45 gün içinde yanıtlarız. Bu hakları kullandığınız için size farklı davranmayız.
 
 Washington ve Nevada'da yaşayanlar: [Tüketici Sağlık Verisi Gizlilik Politikası](consumer-health-data.html) (İngilizce).
 
